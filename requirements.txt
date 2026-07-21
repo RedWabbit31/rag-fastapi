@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+langchain
+langchain-community
+langchain-core
+langgraph
+langchain-openai      # Or langchain-google-genai / langchain-anthropic
+faiss-cpu
+pypdf
